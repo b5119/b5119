@@ -44,26 +44,30 @@ surface-level dev  →  application builder  →  [current]  →  system archite
 *These are two of the several things I'm working on at any one time. Alongside them sit team and client builds in private repositories, coursework and open-source contributions. These two are the ones I can show and walk through.*
 
 <p align="center">
-  <img src="./assets/card-nexus.svg?v=2" alt="Nexus — personal device mesh built in Rust" width="900"/>
+  <img src="./assets/card-nexus.svg?v=3" alt="Nexus — personal device mesh built in Rust" width="900"/>
 </p>
 
-#### `01` — Nexus — Personal Device Mesh *(Active · file mesh and screen streaming working; Android file access designed)*
+#### `01` — Nexus — Personal Device Mesh *(Active · file mesh and screen streaming working; read-only Android file picker built)*
 > *Paired devices, one authenticated mesh — filesystem, streaming, migration*
 
-A **personal device mesh** built from scratch in **Rust**: mount any paired
-device's storage as a real FUSE filesystem, stream its screen over an
-authenticated gRPC channel, and migrate app state between devices — all over
-an mTLS-encrypted, code-paired connection.
+A **personal device mesh** built from scratch in **Rust**: mount a paired
+device's storage as a real FUSE filesystem and stream its screen over an
+authenticated, TLS-encrypted gRPC channel, with a companion SDK for migrating
+app state between devices.
 
 - **Lazy FUSE virtualization** — remote files appear local; bytes move on
   demand, not on mount. Multi-writer conflict detection via vector clocks —
-  concurrent edits keep both versions, never silently lose data.
-- **Device pairing** — 6-digit code exchange, per-device identity certificates,
-  mTLS on every connection. Proven on a real Android phone → Linux laptop mount,
-  byte-exact including chunk-boundary offset reads.
+  concurrent edits keep both versions instead of silently overwriting one.
+- **Device pairing** — 6-digit code or approve-on-host, per-device identity
+  certificates, mTLS for paired desktop clients with token auth over TLS as the
+  fallback.
+- **Proven on real hardware** — Android phone → Linux laptop mount (agent run via
+  `adb shell`), byte-exact including chunk-boundary offset reads.
+- **Android app** — screen viewer with touch and keyboard control, plus a
+  read-only file picker integration (Documents Provider) for paired hosts.
 - **Screen streaming** — H.264 encode (QSV/libx264 fallback) → gRPC
   bidirectional stream → decode + winit display, with raw uinput input injection.
-- **Migration SDK** — app-cooperative state migration with three conflict
+- **Migration SDK** (standalone crate) — app-cooperative state migration with three conflict
   policies (LastWriteWins / AppMerge / KeepBoth), Android JNI bindings via
   the `jni` crate.
 - **Engineering discipline** — 100+ tests, CI-gated on every PR (build + test +
