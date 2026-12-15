@@ -32,7 +32,7 @@ surface-level dev  →  application builder  →  [current]  →  system archite
 ## ◈ At a Glance
 
 <p align="center">
-  <img src="./assets/glance.svg?v=2" alt="1st place at the 2026 ZAMREN Student Hackathon · 100+ merged pull requests across 11 repositories · 100+ tests in Kithmesh · 17 architecture decision records" width="900"/>
+  <img src="./assets/glance.svg?v=3" alt="1st place at the 2026 ZAMREN Student Hackathon · 100+ merged pull requests across 11 repositories · 100+ tests in Kithmesh · 18 architecture decision records" width="900"/>
 </p>
 
 🎓 **Studying** BSc Software Engineering, ZCAS University (final year) &nbsp;·&nbsp; 🔎 **Open to** software engineering internships across systems, backend, blockchain and mobile, and open-source collaboration
@@ -44,7 +44,7 @@ surface-level dev  →  application builder  →  [current]  →  system archite
 *These are two of the several things I'm working on at any one time. Alongside them sit team and client builds in private repositories, coursework and open-source contributions. These two are the ones I can show and walk through.*
 
 <p align="center">
-  <img src="./assets/card-nexus.svg?v=4" alt="Kithmesh — personal device mesh built in Rust" width="900"/>
+  <img src="./assets/card-nexus.svg?v=5" alt="Kithmesh — personal device mesh built in Rust" width="900"/>
 </p>
 
 #### `01` — Kithmesh (formerly Nexus) — Personal Device Mesh *(Active · file mesh and screen streaming working; read-only Android file picker built)*
@@ -71,12 +71,25 @@ app state between devices.
   policies (LastWriteWins / AppMerge / KeepBoth), Android JNI bindings via
   the `jni` crate.
 - **Engineering discipline** — 100+ tests, CI-gated on every PR (build + test +
-  fmt + clippy), branch-protected main, 17 ADRs documenting every real
+  fmt + clippy), branch-protected main, 18 ADRs documenting every real
   constraint hit along the way.
 
 Stack: `Rust` · `Tokio` · `gRPC/tonic` · `FUSE` · `ffmpeg` · `PipeWire` ·
 `TLS/mTLS` · `Android (cargo-ndk)`
 [→ View Repository](https://github.com/b5119/kithmesh)  
+
+<details>
+<summary><b>Kithmesh progress: 10 of 20 milestones met</b></summary>
+
+<br/>
+
+Counted the same way as the roadmap below: each milestone is something I can point to in the repository, and the figure only moves when one lands. The list was drawn up from the project's goals and open issues, so adding a goal lowers the percentage.
+
+| ✅ Met (10) | ⬜ Not yet (10) |
+|:--|:--|
+| TLS gRPC file host · FUSE mount on Linux · vector-clock conflict detection (keeps both copies) · screen streaming to the phone · pairing and mDNS discovery · Android viewer app · read-only Android file picker (emulator-verified) · phone → laptop mount proven on real hardware · storage layer with an Android SAF backend in Rust (tested against a fake) · migration SDK crate | Android as a host running on a device · file-picker writes · file picker verified on a physical device · always-on host (autostart) · auto-connect to the last host · adaptive bitrate / VAAPI · clipboard sync · multi-monitor · per-device revocation and key rotation · macOS client verified |
+
+</details>
 Related: an ext4 partition-recovery case study (read-only diagnosis, device-mapper stitching, zero data lost).
 
 <p align="center"><img src="./assets/doom-divider.svg?v=2" width="860" alt=""/></p>
@@ -305,7 +318,7 @@ Each phase is a checklist of evidence I can point to in a repository. Progress i
 | **01 · Application Builder** | **4 / 4** | App shipped to production (Skutopia) · REST API and dashboard · auth and persistence · automated tests | — |
 | **02 · Backend Engineer** | **7 / 7** | Services with PostgreSQL migrations · contract-first OpenAPI · transactional payout and reconciliation logic · role-based access · CI on every PR · reviewing teammates' PRs · backend function live in production (Supabase Edge Function, Skutopia) | — |
 | **03 · Smart Contracts & dApps** | **7 / 7** | Three contracts · 23-test suite · React dApp · Node/Express backend · OpenZeppelin patterns · deployment script · written security review | Next level, outside ChainBa's scope: public-testnet deployment and an independent audit |
-| **04 · Distributed Systems Engineer** | **6 / 8** | gRPC service boundaries · mTLS device identity · vector-clock conflict detection · FUSE virtual filesystem · real-hardware cross-device test · 17 ADRs | Cross-device replication and sync · fault-injection or consensus work |
+| **04 · Distributed Systems Engineer** | **6 / 8** | gRPC service boundaries · mTLS device identity · vector-clock conflict detection · FUSE virtual filesystem · real-hardware cross-device test · 18 ADRs | Cross-device replication and sync · fault-injection or consensus work |
 | **05 · Systems Architect** | **3 / 8** | Written design decisions (ADRs) · multi-service design from requirements · privacy and compliance by design | Load-tested system · operated in production · led architecture for a team in production · formally reasoned consistency model · incident ownership |
 
 </details>
