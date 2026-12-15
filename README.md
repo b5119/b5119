@@ -32,7 +32,7 @@ surface-level dev  →  application builder  →  [current]  →  system archite
 ## ◈ At a Glance
 
 <p align="center">
-  <img src="./assets/glance.svg?v=1" alt="1st place at the 2026 ZAMREN Student Hackathon · 100+ merged pull requests across 11 repositories · 100+ tests in Nexus · 17 architecture decision records" width="900"/>
+  <img src="./assets/glance.svg?v=2" alt="1st place at the 2026 ZAMREN Student Hackathon · 100+ merged pull requests across 11 repositories · 100+ tests in Kithmesh · 17 architecture decision records" width="900"/>
 </p>
 
 🎓 **Studying** BSc Software Engineering, ZCAS University (final year) &nbsp;·&nbsp; 🔎 **Open to** software engineering internships across systems, backend, blockchain and mobile, and open-source collaboration
@@ -44,10 +44,10 @@ surface-level dev  →  application builder  →  [current]  →  system archite
 *These are two of the several things I'm working on at any one time. Alongside them sit team and client builds in private repositories, coursework and open-source contributions. These two are the ones I can show and walk through.*
 
 <p align="center">
-  <img src="./assets/card-nexus.svg?v=3" alt="Nexus — personal device mesh built in Rust" width="900"/>
+  <img src="./assets/card-nexus.svg?v=4" alt="Kithmesh — personal device mesh built in Rust" width="900"/>
 </p>
 
-#### `01` — Nexus — Personal Device Mesh *(Active · file mesh and screen streaming working; read-only Android file picker built)*
+#### `01` — Kithmesh (formerly Nexus) — Personal Device Mesh *(Active · file mesh and screen streaming working; read-only Android file picker built)*
 > *Paired devices, one authenticated mesh — filesystem, streaming, migration*
 
 A **personal device mesh** built from scratch in **Rust**: mount a paired
@@ -76,7 +76,7 @@ app state between devices.
 
 Stack: `Rust` · `Tokio` · `gRPC/tonic` · `FUSE` · `ffmpeg` · `PipeWire` ·
 `TLS/mTLS` · `Android (cargo-ndk)`
-[→ View Repository](https://github.com/b5119/nexus)  
+[→ View Repository](https://github.com/b5119/kithmesh)  
 Related: an ext4 partition-recovery case study (read-only diagnosis, device-mapper stitching, zero data lost).
 
 <p align="center"><img src="./assets/doom-divider.svg?v=2" width="860" alt=""/></p>

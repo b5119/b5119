@@ -61,7 +61,7 @@
 <circle cx="666.0" cy="262" r="40" fill="none" stroke="#13261b" stroke-width="8"/>
 <circle cx="666.0" cy="262" r="40" fill="none" stroke="#c9a227" stroke-width="8" stroke-linecap="round" stroke-dasharray="251.33" stroke-dashoffset="251.33" transform="rotate(-90 666.0 262)" filter="url(#glow)"><animate attributeName="stroke-dashoffset" values="251.33;62.83;62.83" keyTimes="0;0.2;1" dur="10s" begin="0.75s" repeatCount="indefinite" calcMode="spline" keySplines="0.2 0.8 0.2 1;0 0 1 1"/></circle>
 <text x="666.0" y="271" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">75<tspan font-size="14" fill="#c9a227">%</tspan></text>
-<text x="666.0" y="340" text-anchor="middle" font-size="12.5" fill="#a9d6bb">Nexus · Rust</text>
+<text x="666.0" y="340" text-anchor="middle" font-size="12.5" fill="#a9d6bb">Kithmesh · Rust</text>
 <text x="666.0" y="358" text-anchor="middle" font-size="12.5" fill="#a9d6bb">gRPC · FUSE · mTLS</text>
 <text x="666.0" y="382" text-anchor="middle" font-size="12" fill="#6f9a82">6 / 8 evidence met</text>
 <rect x="614.0" y="391" width="104" height="18" rx="9" fill="#c9a227" fill-opacity="0.14" stroke="#c9a227" stroke-opacity="0.6"/>
