@@ -32,7 +32,7 @@ surface-level dev  →  application builder  →  [current]  →  system archite
 ## ◈ At a Glance
 
 <p align="center">
-  <img src="./assets/glance.svg?v=3" alt="1st place at the 2026 ZAMREN Student Hackathon · 100+ merged pull requests across 11 repositories · 100+ tests in Kithmesh · 18 architecture decision records" width="900"/>
+  <img src="./assets/glance.svg?v=4" alt="1st place at the 2026 ZAMREN Student Hackathon · 320+ merged pull requests across 25 repositories · 100+ tests in Kithmesh · 18 architecture decision records" width="900"/>
 </p>
 
 🎓 **Studying** BSc Software Engineering, ZCAS University (final year) &nbsp;·&nbsp; 🔎 **Open to** software engineering internships across systems, backend, blockchain and mobile, and open-source collaboration
@@ -372,5 +372,5 @@ That isn't discouragement. It's the only honest description of what engineering 
 </p>
 
 <p align="center">
-  <sub>Last updated: November 2026 · Lusaka, Zambia · Built with deliberate intent, not just enthusiasm ☕</sub>
+  <sub>Last updated: December 2026 · Lusaka, Zambia · Built with deliberate intent, not just enthusiasm ☕</sub>
 </p>
