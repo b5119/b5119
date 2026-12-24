@@ -47,7 +47,7 @@ surface-level dev  →  application builder  →  [current]  →  system archite
   <img src="./assets/card-nexus.svg?v=5" alt="Kithmesh — personal device mesh built in Rust" width="900"/>
 </p>
 
-#### `01` — Kithmesh (formerly Nexus) — Personal Device Mesh *(Active · file mesh and screen streaming working; read-only Android file picker built)*
+#### `01` — Kithmesh (formerly Nexus) — Personal Device Mesh *(Active · file mesh and screen streaming working; an Android tablet can share a folder that a laptop mounts over Wi-Fi)*
 > *Paired devices, one authenticated mesh — filesystem, streaming, migration*
 
 A **personal device mesh** built from scratch in **Rust**: mount a paired
@@ -61,10 +61,13 @@ app state between devices.
 - **Device pairing** — 6-digit code or approve-on-host, per-device identity
   certificates, mTLS for paired desktop clients with token auth over TLS as the
   fallback.
-- **Proven on real hardware** — Android phone → Linux laptop mount (agent run via
-  `adb shell`), byte-exact including chunk-boundary offset reads.
-- **Android app** — screen viewer with touch and keyboard control, plus a
-  read-only file picker integration (Documents Provider) for paired hosts.
+- **Proven on real hardware** — a Linux laptop pairs with an Android tablet by
+  approval, finds it on Wi-Fi, mounts a folder the owner chose and edits it:
+  byte-identical transfers both ways, directories, edits visible on both sides.
+- **Android app** — screen viewer with touch and keyboard control; a read-only
+  file picker integration (Documents Provider) for paired hosts; and a
+  **Share this device** screen (foreground service, folder picker, Pair / Deny
+  notification) that runs the Rust host in-process.
 - **Screen streaming** — H.264 encode (QSV/libx264 fallback) → gRPC
   bidirectional stream → decode + winit display, with raw uinput input injection.
 - **Migration SDK** (standalone crate) — app-cooperative state migration with three conflict
@@ -79,15 +82,15 @@ Stack: `Rust` · `Tokio` · `gRPC/tonic` · `FUSE` · `ffmpeg` · `PipeWire` ·
 [→ View Repository](https://github.com/b5119/kithmesh)  
 
 <details>
-<summary><b>Kithmesh progress: 10 of 20 milestones met</b></summary>
+<summary><b>Kithmesh progress: 11 of 20 milestones met</b></summary>
 
 <br/>
 
 Counted the same way as the roadmap below: each milestone is something I can point to in the repository, and the figure only moves when one lands. The list was drawn up from the project's goals and open issues, so adding a goal lowers the percentage.
 
-| ✅ Met (10) | ⬜ Not yet (10) |
+| ✅ Met (11) | ⬜ Not yet (9) |
 |:--|:--|
-| TLS gRPC file host · FUSE mount on Linux · vector-clock conflict detection (keeps both copies) · screen streaming to the phone · pairing and mDNS discovery · Android viewer app · read-only Android file picker (emulator-verified) · phone → laptop mount proven on real hardware · storage layer with an Android SAF backend in Rust (tested against a fake) · migration SDK crate | Android as a host running on a device · file-picker writes · file picker verified on a physical device · always-on host (autostart) · auto-connect to the last host · adaptive bitrate / VAAPI · clipboard sync · multi-monitor · per-device revocation and key rotation · macOS client verified |
+| TLS gRPC file host · FUSE mount on Linux · vector-clock conflict detection (keeps both copies) · screen streaming to the phone · pairing and mDNS discovery · Android viewer app · read-only Android file picker (emulator-verified) · phone → laptop mount proven on real hardware · storage layer with an Android SAF backend in Rust (tested against a fake) · migration SDK crate · Android as a host running on a device (foreground service, folder picker, laptop mounts it over Wi-Fi) | file-picker writes · file picker verified on a physical device · always-on host (autostart) · auto-connect to the last host · adaptive bitrate / VAAPI · clipboard sync · multi-monitor · per-device revocation and key rotation · macOS client verified |
 
 </details>
 Related: an ext4 partition-recovery case study (read-only diagnosis, device-mapper stitching, zero data lost).
