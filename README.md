@@ -262,6 +262,18 @@ Stack: `Next.js` · `Python` · `FastAPI` · `Hyperledger Fabric` · `PostgreSQL
 
 <p align="center"><img src="./assets/doom-divider.svg?v=2" width="860" alt=""/></p>
 
+## ◈ Open-Source Contributions
+
+Merged pull requests in projects I don't own:
+
+| Project | Contribution | PR |
+|---|---|---|
+| [OpenLightingProject/open-fixture-library](https://github.com/OpenLightingProject/open-fixture-library) | Fixed dead links in 12 fixture definitions | [#6551](https://github.com/OpenLightingProject/open-fixture-library/pull/6551) |
+| [embeddings-benchmark/mteb](https://github.com/embeddings-benchmark/mteb) | Added the SGPT specb models to the benchmark | [#6254](https://github.com/embeddings-benchmark/mteb/pull/6254) |
+| [embeddings-benchmark/results](https://github.com/embeddings-benchmark/results) | Added benchmark results for SGPT-125M-weightedmean-msmarco-specb-bitfit | [#921](https://github.com/embeddings-benchmark/results/pull/921) |
+
+<p align="center"><img src="./assets/doom-divider.svg?v=2" width="860" alt=""/></p>
+
 ## ◈ 2026 Engineering Growth & Collaboration
 
 ### Technical Growth Areas
